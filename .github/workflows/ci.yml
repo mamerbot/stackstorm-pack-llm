@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - uses: mindsers/changelog-reader-action@v2.2.3
+      - uses: mindsers/changelog-reader-action@v2.4.0
         with:
           validation_level: error
           path: ./CHANGELOG.md
